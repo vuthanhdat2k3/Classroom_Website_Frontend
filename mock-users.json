@@ -1,0 +1,20 @@
+[
+  {
+    "username": "dat",
+    "email": "dat@gmail.com",
+    "password": "123456",
+    "token": "fake-jwt-1757306601395"
+  },
+  {
+    "username": "duy",
+    "email": "duy@gmail.com",
+    "password": "123456",
+    "token": "fake-jwt-1757306965108"
+  },
+  {
+    "username": "thanh",
+    "email": "thanh@gmail.com",
+    "password": "123456",
+    "token": "fake-jwt-1757311323846"
+  }
+]
